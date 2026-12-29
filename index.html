@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0b1024">
+  <title>Pip's Acorn Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">&#127808;</span>
+        <div>
+          <h1>Pip's Acorn Quest</h1>
+          <p>A tiny platform adventure</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="pauseBtn" type="button" title="Pause (P)">Pause</button>
+        <button id="muteBtn" type="button" title="Toggle sound (M)">Sound: On</button>
+        <button id="restartBtn" type="button" title="Start a fresh run">New Game</button>
+      </div>
+    </header>
+
+    <section class="frame" aria-label="Game screen">
+      <canvas id="game" width="960" height="544" tabindex="0" aria-label="Pip's Acorn Quest game. Use arrow keys to move, Space to jump."></canvas>
+    </section>
+
+    <section class="keys" aria-label="Controls">
+      <span><kbd>&larr;</kbd><kbd>&rarr;</kbd> or <kbd>A</kbd><kbd>D</kbd> Move</span>
+      <span><kbd>Space</kbd> / <kbd>&uarr;</kbd> Jump</span>
+      <span><kbd>Shift</kbd> Run</span>
+      <span><kbd>P</kbd> Pause</span>
+      <span><kbd>M</kbd> Mute</span>
+    </section>
+
+    <section class="touch" id="touchControls" aria-label="Touch controls">
+      <div class="touch-move">
+        <button type="button" data-action="left" aria-label="Move left">&#9664;</button>
+        <button type="button" data-action="right" aria-label="Move right">&#9654;</button>
+      </div>
+      <div class="touch-act">
+        <button type="button" data-action="run" class="touch-run" aria-label="Run">B</button>
+        <button type="button" data-action="jump" class="touch-jump" aria-label="Jump">A</button>
+      </div>
+    </section>
+
+    <p class="tip">Stomp the Gloomps, grab the Golden Acorn, and reach the flag. The ground is not always friendly.</p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
